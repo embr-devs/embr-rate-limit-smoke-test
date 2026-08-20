@@ -1,0 +1,7 @@
+platform: nodejs
+platformVersion: "24.13.0"
+autoDeploy: true
+
+run:
+  port: 3000
+  startCommand: node server.js
