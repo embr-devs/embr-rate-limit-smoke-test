@@ -30,8 +30,8 @@ Dependency-free Node.js app used by the Embr no-Fortio Stage rate-limit test.
 The environments must be distinct. Compatibility and regional aliases for one
 environment share a YARP route ID and cannot prove route isolation.
 
-Use the resulting hostnames with the Stage procedure in the Embr repository:
-`docs/runbooks/shared-stamp-rate-limit-validation.md`.
+Use the resulting hostnames with
+[Stage Rate-Limit Smoke Test (No Fortio)](https://github.com/coreai-microsoft/embr/blob/main/docs/runbooks/shared-stamp-rate-limit-validation.md).
 
 Delete both environments after the test.
 
