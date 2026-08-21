@@ -17,7 +17,7 @@ Dependency-free Node.js app used by the Embr no-Fortio Stage rate-limit test.
 1. Fork this repository to the GitHub account connected to your Embr stamp.
 2. Select an authenticated Embr CLI profile for the target stamp.
 3. Run the deployment/test wrapper from the Embr repository as documented in
-   [Stage Rate-Limit Smoke Test (No Fortio)](https://github.com/coreai-microsoft/embr/blob/main/docs/runbooks/shared-stamp-rate-limit-validation.md).
+   [Shared-Stamp Rate-Limit Smoke Test (No Fortio)](https://github.com/coreai-microsoft/embr/blob/main/docs/runbooks/shared-stamp-rate-limit-validation.md).
 
 The wrapper creates one project when needed, deploys two temporary environments,
 runs the test, and cleans up. The environments are distinct because aliases for
